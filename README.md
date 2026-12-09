@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# RB Pratas | E-commerce de Joias em Prata 925
 
-## Getting Started
+### Desenvolvimento de uma plataforma de comércio eletrônico
 
-First, run the development server:
+## Sobre o projeto
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+A RB Pratas é um projeto de desenvolvimento de uma plataforma de e-commerce voltada à comercialização de joias em prata 925.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+O projeto surgiu a partir de uma necessidade real de negócio: ampliar a presença digital da marca, organizar o processo de vendas e proporcionar aos clientes uma experiência de compra mais prática, intuitiva e acessível.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Atualmente, a empresa realiza suas vendas principalmente por meio do Instagram e WhatsApp. A proposta é evoluir esse modelo para uma plataforma própria, centralizando o catálogo de produtos e preparando a estrutura para futuras integrações com outros canais de venda.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Funcionalidades desenvolvidas
 
-## Learn More
+A versão atual apresenta uma estrutura funcional de loja virtual, incluindo:
 
-To learn more about Next.js, take a look at the following resources:
+- Catálogo com mais de 200 produtos reais.
+- Organização dos produtos por categorias.
+- Exibição de imagens e informações dos produtos.
+- Carrinho de compras interativo.
+- Inclusão, remoção e alteração de quantidades dos produtos.
+- Simulação de cálculo de frete.
+- Encaminhamento de pedidos pelo WhatsApp.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Tecnologias utilizadas
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Next.js
+- React
+- TypeScript
+- HTML
+- CSS
+- Git e GitHub
 
-## Deploy on Vercel
+## Próximas etapas e evolução do projeto
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+O RB Pratas está em desenvolvimento contínuo. A proposta é ampliar gradualmente suas funcionalidades, transformando a versão atual em uma solução mais completa de gestão e operação de e-commerce.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Entre as evoluções planejadas estão:
+
+**1. Estrutura de dados e administração**
+- Implementação de banco de dados.
+- Desenvolvimento de painel administrativo.
+- Cadastro, edição e gerenciamento de produtos.
+- Controle de estoque.
+- Gestão de pedidos e clientes.
+- Relatórios para acompanhamento das vendas.
+
+**2. Pagamentos e logística**
+- Integração com Mercado Pago.
+- Implementação de pagamentos via Pix e cartão.
+- Integração com serviços de cálculo de frete e logística.
+- Automatização de etapas do processo de compra.
+
+**3. Expansão para marketplaces e redes sociais**
+- Integração com TikTok Shop.
+- Possibilidade de integração com Mercado Livre.
+- Possibilidade de integração com Shopee.
+- Expansão dos canais de comercialização e sincronização de informações entre plataformas.
+
+As integrações dependerão da disponibilidade das APIs, autorizações comerciais, cadastros e credenciais necessários.
+
+## Objetivo do projeto
+
+Mais do que desenvolver uma loja virtual, o objetivo é construir uma solução digital que atenda às necessidades reais de um negócio, considerando seus processos, regras comerciais, experiência do usuário e possibilidades de crescimento.
+
+O desenvolvimento também permite aplicar conhecimentos de análise de sistemas, levantamento de requisitos, organização de dados, desenvolvimento de interfaces e evolução de soluções tecnológicas.
+
+## Status do projeto
+
+Em desenvolvimento — versão inicial funcional disponível.
+
+Novas funcionalidades e integrações serão implementadas progressivamente.
+
+---
+
+**RB Pratas | Tecnologia aplicada a um negócio real.**
